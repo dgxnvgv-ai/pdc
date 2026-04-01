@@ -1,0 +1,8 @@
+node_modules/
+.playwright-profile/
+output/
+*.log
+*.xlsx
+
+/data/*.json
+!/data/*.example.json

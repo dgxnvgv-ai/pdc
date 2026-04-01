@@ -1,0 +1,13 @@
+{
+  "name": "product-card-detail-export-tools",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Manual Playwright export tools for TikTok Shop product card detail reports.",
+  "scripts": {
+    "manual:tiktok:product-card": "node scripts/manual_tiktok_shop_product_card_export.js",
+    "ui:tiktok:product-card": "node scripts/manual_tiktok_product_card_ui_server.js"
+  },
+  "dependencies": {
+    "playwright": "1.58.2"
+  }
+}
